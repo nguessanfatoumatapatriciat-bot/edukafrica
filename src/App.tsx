@@ -2,6 +2,7 @@ import { HashRouter, Routes, Route } from "react-router-dom";
 import { Layout, Section, TitreSection, Icone, Reveal } from "./components";
 import Home from "./pages/Home";
 import Prof, { ListeProfs } from "./pages/Prof";
+import Parcours from "./pages/Parcours";
 import Tools from "./pages/Tools";
 import Examens from "./pages/Examens";
 import Planner from "./pages/Planner";

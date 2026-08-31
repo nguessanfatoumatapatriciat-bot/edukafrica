@@ -47,6 +47,14 @@ const TRACES: Record<string, ReactNode> = {
   telephone: (<><rect x="7" y="3.5" width="10" height="17" rx="2.5" /><path d="M10.5 18h3" /></>),
   eleve: (<><circle cx="12" cy="8" r="3.5" /><path d="M5 20c0-3.6 3-6 7-6s7 2.4 7 6" /></>),
   tableau: (<><rect x="3.5" y="4.5" width="17" height="12" rx="1.5" /><path d="M12 16.5V20M8.5 20h7M7 8.5c1.5 2 2 3.5 1.5 5M15.5 8.5c-1.5 2-2 3.5-1.5 5" /></>),
+  chemin: (<><path d="M5 19.5c6.5 0 4-6.5 9-7.8 3.4-.9 5-2.3 5-4.7" /><path d="M9.5 15.2c1.7-.6 2.9-1.5 3.9-2.6" strokeDasharray="2.5 3" /><circle cx="5" cy="19.5" r="1.7" fill="currentColor" stroke="none" /><circle cx="19" cy="6" r="1.7" fill="currentColor" stroke="none" /></>),
+  flamme: (<><path d="M12 3.5c.6 3.2-3.8 4.8-3.8 8.4a3.8 3.8 0 0 0 7.6 0c0-1.6-.7-2.8-1.4-3.7-.3 1.1-.9 1.8-1.9 2.2.6-2.5-.1-5.2-.5-6.9Z" /><path d="M8.5 18.8a6.3 6.3 0 0 0 7 0" /></>),
+  etoile: (<><path d="m12 4 2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 9.3l5-.7Z" /></>),
+  eclair: (<><path d="M13.2 3.5 5.5 13.7h5L9.3 20.5 17.5 10h-5.3Z" /></>),
+  trophee: (<><path d="M7.5 4h9v4.6a4.5 4.5 0 0 1-9 0Z" /><path d="M7.5 5.5H4.6a3 3 0 0 0 3.2 3.3M16.5 5.5h2.9a3 3 0 0 1-3.2 3.3M12 13.5v3M8.5 20h7M10 16.5h4l.6 3.5H9.4Z" /></>),
+  cloche: (<><path d="M6 16v-5.5a6 6 0 0 1 12 0V16l1.6 2.5H4.4Z" /><path d="M10 21a2.2 2.2 0 0 0 4 0" /></>),
+  nuage: (<><path d="M7 17.5a4 4 0 0 1-.6-7.9 5.5 5.5 0 0 1 10.7 1A3.5 3.5 0 0 1 16.5 17.5Z" /><path d="m9.5 13 2 2 3.5-3.5" /></>),
+  medaille: (<><circle cx="12" cy="14.5" r="4.5" /><path d="m9.9 10.7-3.1-6.2h4.1L12 8l1.1-3.5h4.1l-3.1 6.2" /><path d="M12 13v2.6" /></>),
 };
 
 export function Icone({ nom, taille = 20, className = "" }: { nom: string; taille?: number; className?: string }) {
@@ -162,6 +170,7 @@ export function SelecteurClasse() {
 const LIENS = [
   { to: "/", label: "Accueil", ic: "tableau" },
   { to: "/profs", label: "Profs IA", ic: "craie" },
+  { to: "/parcours", label: "Parcours", ic: "chemin" },
   { to: "/outils", label: "Exposés & résumés", ic: "etincelle" },
   { to: "/examens", label: "Anciens sujets", ic: "doc" },
   { to: "/planner", label: "Ma semaine", ic: "calendrier" },
