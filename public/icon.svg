@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b4632"/>
+  <rect width="512" height="512" rx="112" fill="url(#grain)" opacity="0.06"/>
+  <defs>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#f8f5ea"/>
+    </pattern>
+  </defs>
+  <g stroke="#f07f00" stroke-width="34" fill="none" stroke-linecap="round">
+    <path d="M330 148c-18-16-44-26-74-26-62 0-112 52-112 116s50 116 112 116c30 0 56-10 74-26"/>
+    <path d="M330 210h-118M330 272h-118"/>
+  </g>
+  <circle cx="352" cy="352" r="26" fill="#f8f5ea"/>
+  <g>
+    <rect x="64" y="408" width="76" height="40" fill="#f07f00"/>
+    <rect x="140" y="408" width="56" height="40" fill="#ffd23f"/>
+    <rect x="196" y="408" width="76" height="40" fill="#1f9d66"/>
+    <rect x="272" y="408" width="56" height="40" fill="#e63946"/>
+    <rect x="328" y="408" width="76" height="40" fill="#f07f00"/>
+    <rect x="64" y="408" width="340" height="8" fill="#04231a" opacity="0.35"/>
+  </g>
+</svg>
